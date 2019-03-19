@@ -16,7 +16,7 @@ iProxy 是基于 https://github.com/avwo/whistle 开发的一个桌面代理工�
 - 规则匹配次数
 
 ## 配置范例
-```html
+```bash
 # 传统hosts配置
 127.0.0.1 www.example.com # 等价于： www.example.com  127.0.0.1
 127.0.0.1 a.example.com b.example.com c.example.com
