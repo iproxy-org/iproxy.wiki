@@ -4,7 +4,9 @@ iProxy 是基于 https://github.com/avwo/whistle 开发的一个桌面代理工�
 
 ## 安装
 
-到 https://github.com/iproxy-org/iproxy/releases/latest 下载最新版本并安装
+[https://iproxy-org.github.io/iproxy/download.html](https://iproxy-org.github.io/iproxy/download.html)
+
+下载最新版本并安装
 
 ## 功能
 
