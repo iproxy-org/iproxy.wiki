@@ -1,6 +1,6 @@
 ## iProxy
 
-iProxy 是基于 https://github.com/avwo/whistle 开发的一个桌面代理工具，当前只有 macOS 版本。
+iProxy 是基于 [whistle](https://github.com/avwo/whistle) 开发的一个桌面代理工具，当前只有 macOS 版本。
 
 ## 安装
 
