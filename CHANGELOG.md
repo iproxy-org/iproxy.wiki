@@ -1,3 +1,6 @@
+# 2.0.5
+- 修复手机代理中二维码无效的问题
+
 # 2.0.4
 - 修复命中次数可能挡住规则的问题：https://github.com/iproxy-org/iproxy/issues/3
 - 增加启动项
